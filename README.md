@@ -4,12 +4,7 @@
 A semantic retrieval recommender that provides suggestions based on user-driven Amazon reviews.
 </div>
 
-<h3 align="center">
-   <a href=""><b>View Demo</b></a> &vert;
-   <a href=""><b>Whitepaper</b></a> &vert;
-   <a href=""><b>Documentation</b></a> &vert;
-   <a href=""><b>API Reference</b></a>
-</h3>
+
 
 ![Static Badge](https://img.shields.io/badge/Python-3.9%2B-blue?style=flat&logo=python)
 ![Static Badge](https://img.shields.io/badge/GCP-BigQuery-green?style=flat&logo=googlebigquery)
