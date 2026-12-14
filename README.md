@@ -1,4 +1,4 @@
-# RAG‑based Semantic Retrieval Recommender for E-commerce
+# Context-aware-recommendation-engine
 
 <div align="center">
 A semantic retrieval recommender that provides suggestions based on user-driven Amazon reviews.
